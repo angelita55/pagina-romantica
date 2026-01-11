@@ -1,0 +1,385 @@
+body {
+    background: linear-gradient(to bottom, #000000);
+    font-family: Blackadder ITC;
+    margin: 0;
+    height: 100vh;
+}
+
+
+
+/* Fondo del candado */
+.fondo-candado {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #000000, #2b1b12);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Georgia', serif;
+}
+
+/* Caja principal */
+#candado {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px 30px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    animation: aparecer 1.2s ease;
+}
+
+/* Candado grande */
+.lock {
+    font-size: 70px;
+    margin-bottom: 15px;
+    animation: latido 2s infinite;
+}
+
+/* Texto */
+#candado h2 {
+    color: #f5e6d3;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Input de fecha */
+#clave {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    text-align: center;
+    outline: none;
+    background: rgba(255,255,255,0.9);
+    margin-bottom: 15px;
+}
+
+/* Botón */
+#candado input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: #7a4a2e;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+}
+
+#candado input[type="submit"]:hover {
+    background: #8d5a3a;
+    transform: scale(1.05);
+}
+
+/* Error */
+#error {
+    margin-top: 10px;
+    color: #ffb4b4;
+    font-size: 14px;
+}
+
+/* Animaciones */
+@keyframes latido {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.pantalla {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    min-height: 100vh; /* 👈 en lugar de height */
+    box-sizing: border-box;
+}
+
+.oculto {
+    display: none;
+}
+
+/* CANDADO */
+.lock {
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+
+input[type="password"] {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    text-align: center;
+}
+
+input[type="submit"] {
+    background-color: #3d1b03;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+#error {
+    color: red;
+    margin-top: 10px;
+}
+
+/* CARTA */
+h1 {
+    color: #fff;
+    
+}
+
+.mensaje {
+    width: 100%;
+    max-width: 750px;
+    
+    padding: 28px 32px;
+    border-radius: 20px;
+    margin: 22px auto;
+    color: #fcfafa;
+    line-height: 1.8;
+    font-size: 16px;
+    font-family: Copperplate Gothic Bold;
+}
+
+.timeline-fotos {
+    position: fixed;
+    top: 0;
+    width: 160px;
+    height: 100vh;
+    overflow: hidden;
+    z-index: 1;
+}
+/* TEXTO TE AMO */
+/* TEXTO AMOROSO */
+.teamo {
+    margin-top: 30px;
+    font-family: 'Georgia', serif;
+    font-size: 24px;
+    text-align: center;
+    color: #f7e7d3;
+    letter-spacing: 2px;
+
+    /* Aura de luz */
+    text-shadow:
+        0 0 10px rgba(255, 210, 170, 0.6),
+        0 0 20px rgba(255, 180, 140, 0.4),
+        0 0 40px rgba(255, 140, 100, 0.25);
+
+    opacity: 0;
+    transform: scale(0.95);
+}
+
+/* Activación */
+.teamo.activo {
+    opacity: 1;
+    animation: latidoAmor 2.5s infinite ease-in-out;
+}
+
+/* Latido romántico */
+@keyframes latidoAmor {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+input[type="submit"] {
+    background: linear-gradient(135deg, #7a4a2e, #a06a47);
+    box-shadow: 0 8px 20px rgba(160, 106, 71, 0.4);
+}
+
+input[type="submit"]:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #8d5a3a, #b57b55);
+}
+
+/* Posiciones */
+.timeline-fotos.izquierda {
+    left: 20px;
+}
+
+.timeline-fotos.derecha {
+    right: 20px;
+}
+
+/* Contenedor de fotos */
+.fotos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    animation: subirFotos 20s infinite linear;
+    padding-top: 40px;
+}
+
+/* Estilo de las imágenes */
+.fotos img {
+    width: 130px;
+    height: auto;
+    border-radius: 18px;
+    object-fit: cover;
+    filter: grayscale(100%) contrast(1.1);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.25);
+    transition: transform 0.6s ease, filter 0.6s ease;
+}
+
+.fotos img:hover {
+    transform: scale(1.05);
+    filter: grayscale(70%);
+}
+
+
+@keyframes subirFotos {
+    0% {
+        transform: translateY(100vh);
+    }
+    100% {
+        transform: translateY(-100%);
+    }
+}
+
+
+
+.corazon {
+    position: fixed;
+    top: -20px;
+    font-size: 20px;
+    color: #8b5a2b; /* café */
+    animation: caer linear forwards;
+    z-index: 0;
+}
+
+@keyframes caer {
+    to {
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+}
+#contenido {
+    justify-content: flex-start;
+    padding-top: 60px;
+    padding-bottom: 80px;
+}
+.linea {
+    width: 120px;
+    height: 2px;
+    background: rgba(255,255,255,0.6);
+    margin: 15px auto 25px;
+    border-radius: 5px;
+}
+#contenido {
+    animation: aparecer 2s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.fotos img {
+    width: 150px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    opacity: 0.85;
+    transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.fotos img:hover {
+    transform: scale(1.05);
+    opacity: 1;
+}
+
+/* ===== DESPEDIDA ===== */
+
+.despedida {
+    background-color: #000;
+    background-image: radial-gradient(#333 1px, transparent 1px);
+    background-size: 20px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    animation: fadeIn 2s ease;
+}
+
+.corazon-despedida {
+    width: 260px;
+    height: 240px;
+    background: #7a4a2e;
+    position: relative;
+    transform: rotate(-45deg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: latido 2.5s infinite;
+}
+
+.corazon-despedida::before,
+.corazon-despedida::after {
+    content: "";
+    width: 260px;
+    height: 240px;
+    background: #7a4a2e;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.corazon-despedida::before {
+    top: -120px;
+    left: 0;
+}
+
+.corazon-despedida::after {
+    left: 120px;
+    top: 0;
+}
+
+.corazon-despedida p {
+    transform: rotate(45deg);
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    font-family: 'Segoe UI', cursive;
+    padding: 20px;
+    z-index: 2;
+    line-height: 1.4;
+}
+
+/* ANIMACIONES */
+@keyframes latido {
+    0%, 100% { transform: rotate(-45deg) scale(1); }
+    50% { transform: rotate(-45deg) scale(1.05); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}

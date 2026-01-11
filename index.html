@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para usted</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="pantalla-completa">
+
+    <!-- LADO IZQUIERDO: CANDADO -->
+    <div id="candado" class="pantalla fondo-candado">
+        <div class="lock">🔒</div>
+        <h2>Ingresa nuestra fecha especial</h2>
+
+        <input 
+            type="text" 
+            id="clave" 
+            placeholder="DD/MM/AAAA"
+            maxlength="10"
+            inputmode="numeric"
+        >
+
+        <input type="submit" value="Abrir" onclick="verificar()">
+        <p id="error"></p>
+    </div>
+
+    <!-- LADO DERECHO: IMAGEN -->
+    <div class="lado-imagen"></div>
+
+</div>
+
+
+
+<!-- CONTENIDO -->
+<div id="contenido" class="pantalla oculto">
+
+    <h1>Para usted Sebastian, que fue parte de mi historia </h1>
+    <div class="linea"></div>
+
+    <p class="mensaje">
+        No sé muy bien por qué estoy escribiendo esto. Simplemente quiero desahogarme sin sentir rabia, muchas veces he querido odiarme por todo, porque me siento culpable como si yo hubiera sido lo peor en su vida a lo mejor si, pero luego recuerdo lo feliz que eramos lo feliz que era yo, porque usted se esta llevando una parte de mi que nadie ha conocido, no quero rogarle mas, menos obligarlo ni que crea que quiero que regresemos, bueno si quisiera pero no no se puede, usted ya no quiere y lo entiendo, hay muchas cosas que ya no permiten que estemos juntos, mis acciones, las palabras herientes, los tratos, incluso su familia. <br> Probablemente para usted es patetico todo esto incluso hasta a mi me da pena enviarle todo esto porque siento que ya no le interesa en lo mas minimo pero lo hago porque tal vez  callarlo me duele más que decirlo. <br> De aqui en adelante se van ilusiones, y eso duele bastante, Tal vez porque aunque para usted ya no signifique nada, para mí sigue siendo todo. Yo sí quería hacer las cosas bien. De verdad que sí. Quería quedarme, queria vivir experiencias, risas, intentarlo y que esta vez sea perfecto. Pero la situación en la que estamos no lo permitió, y aunque mi corazón luchó hasta el final, no siempre alcanza con amar. Con el dolor más grande que he sentido, me tengo que alejar de usted. No porque deje de sentir, sino porque quedarme así me rompe el alma. Como usted lo dijo… olvidarnos así de fácil. Y aunque para mí no sea fácil, aunque cada recuerdo pese, tengo que aceptar que hay amores que no se quedan, solo se guardan. <br>Desde el día que lo conocí sentí algo distinto. Esa primera mirada, esas conversaciones que parecían simples pero lo cambiaron todo. Cuando salimos por primera vez y lo mire en chanclas, cuando nos besamos en ese parque y su sonrisa iluminaba más que cualquier lugar, cuando hicimos el amor por primera vez, cuando le entregue mi cuerpo con toda la confianza del mundo, cuando planeabamos una vida juntos, usted, yo y nuestra luisita, cuando incluso planeamos irnos a vivir en un cuartico. yo fui feliz… de verdad. Sé que cometí errores, y cargo con ellos todos los días. Pero solo usted y yo sabemos lo que fuimos, lo que sentimos cuando estábamos juntos, cuando el mundo se hacía pequeño y todo parecía tener sentido. Esta no es una página cualquiera. Es el lugar donde dejo lo que no supe soltar, lo que amé sin medida, lo que siempre va a existir en mí, aunque hoy tenga que aprender a vivir sin usted. Me voy sin reproches. Me voy con lágrimas, con recuerdos, con un amor que no se apaga, pero que entiende que a veces amar también es saber irse. Y si algún día piensa en mí, quiero que recuerde esto: aquí hubo alguien llamada Angela una niña inmadura que lo amó de verdad, que quiso quedarse, y que con el corazón hecho pedazos, eligió soltar. Esta no es una página cualquiera. Es un lugar donde guardé lo que fuimos, lo que sentí y lo que siempre va a existir, aunque nuestros caminos hoy sean distintos. Gracias por cada risa, cada abrazo, por los momentos simples y los difíciles. Y asi me despido Sebastian con todo el amor del mundo y con la felicidad de verlo conocido y saber que usted fue mi primer amor.
+    </p>
+
+    <!-- TIMELINE IZQUIERDA -->
+    <div class="timeline-fotos izquierda">
+        <div class="fotos">
+            <img src="fotito8.jpeg">
+            <img src="fotito2.jpeg">
+            <img src="fotito3.jpeg">
+            <img src="fotito10.jpeg">
+            <img src="fotito5.jpeg">
+            <img src="fotito6.jpeg">
+            <img src="fondocandado.jpeg">
+        </div>
+    </div>
+
+    <!-- TIMELINE DERECHA -->
+    <div class="timeline-fotos derecha">
+        <div class="fotos">
+            
+            <img src="fotito7.jpeg">
+            <img src="fotito1.jpeg">
+            <img src="fotito9.jpeg">
+            <img src="fotito4.jpeg">
+            <img src="fotito11.jpeg">
+            <img src="fotito12.jpeg">
+            <img src="fondocandado.jpeg">
+        </div>
+    </div>
+
+    <input type="submit" value="Siempre te amaré 🤎" onclick="mostrarTeAmo()">
+<p id="teamo" class="teamo"></p>
+
+
+
+<!-- PANTALLA DESPEDIDA -->
+<div id="despedida" class="pantalla despedida oculto">
+    <div class="corazon-despedida">
+        <p>Adiós para siempre,<br>mi niño, MI TODO🤎</p>
+    </div>
+</div>
+
+</div>
+
+<!-- MÚSICA -->
+<audio id="musica" loop>
+    <source src="LordHuron.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
